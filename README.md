@@ -134,3 +134,8 @@ Run the feature's `Install.cmd` after changing a file here.
   so oddly shaped or transparent windows can count as covering.
 - Raising a window without changing focus relies on Windows allowing it for
   the focused window, with an always-on-top on/off toggle as a fallback.
+
+## Licence
+
+MIT; see `LICENSE`. AutoHotkey and PowerToys are separate programs with
+their own licences and are not included here.

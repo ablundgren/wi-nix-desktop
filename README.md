@@ -1,6 +1,6 @@
 # wi-nix-desktop
 
-Unix-style desktop habits for Windows 11: the window behaviours you got from
+*nix-style desktop habits for Windows 11: the window behaviours you got from
 Sun workstations running SunOS and Solaris in the late 1980s and 1990s, and
 still get from KDE and other Unix window managers today, rebuilt from
 Windows settings, PowerToys and two small AutoHotkey scripts.
